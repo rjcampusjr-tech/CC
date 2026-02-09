@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Opening PDF</title>
+</head>
+<body style="margin:0">
+<iframe 
+  src="https://www.sss.gov.ph/wp-content/uploads/2025/06/SSS-Citizens-Charter-2025-1st-Edition.pdf#page=13"
+  width="100%" 
+  height="100vh"
+  style="border:none;">
+</iframe>
+</body>
+</html>
